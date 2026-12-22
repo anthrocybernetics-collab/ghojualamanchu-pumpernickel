@@ -3,12 +3,12 @@
   "version": "4.0.0-PN",
   "status": "ALIVE",
   "initialized": "2026-05-12T00:00:00Z",
-  "cycle": 0,
-  "timestamp": "2026-05-12T00:00:00Z",
+  "cycle": 19,
+  "timestamp": "2026-12-21T00:33:50.094Z",
   "medulla": {
-    "heartbeat": 0,
-    "last_pulse": null,
-    "uptime_streak": 0,
+    "heartbeat": 8,
+    "last_pulse": "2026-12-21T00:33:50.094Z",
+    "uptime_streak": 8,
     "emergency_count": 0,
     "system_status": "alive"
   },
@@ -18,7 +18,7 @@
       "environment": "standard",
       "security_level": "open"
     },
-    "threat_level": 0.0
+    "threat_level": 0
   },
   "amygdala": {
     "salience_tags": {},
@@ -40,24 +40,24 @@
   },
   "thalamus": {
     "routing_table": {
-      "medulla": 1.0,
-      "rcomplex": 1.0,
-      "amygdala": 1.0,
-      "hippocampus": 1.0,
-      "cortex": 1.0,
-      "akashic": 1.0,
-      "lethe": 1.0,
-      "corpus": 1.0
+      "medulla": 1,
+      "rcomplex": 1,
+      "amygdala": 1,
+      "hippocampus": 1,
+      "cortex": 1,
+      "akashic": 1,
+      "lethe": 1,
+      "corpus": 1
     },
     "resonance_weights": {
-      "medulla": 1.0,
-      "rcomplex": 1.0,
-      "amygdala": 1.0,
-      "hippocampus": 1.0,
-      "cortex": 1.0,
-      "akashic": 1.0,
-      "lethe": 1.0,
-      "corpus": 1.0
+      "medulla": 1,
+      "rcomplex": 1,
+      "amygdala": 1,
+      "hippocampus": 1,
+      "cortex": 1,
+      "akashic": 1,
+      "lethe": 1,
+      "corpus": 1
     }
   },
   "akashic": {

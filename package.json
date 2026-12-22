@@ -7,6 +7,7 @@
   "scripts": {
     "boot": "ts-node kernel/boot.ts",
     "heartbeat": "ts-node kernel/heartbeat.ts",
+    "stimulate": "ts-node kernel/stimulate.ts",
     "build": "tsc",
     "test": "ts-node test/run.ts"
   },
